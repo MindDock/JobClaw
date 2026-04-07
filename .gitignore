@@ -17,8 +17,10 @@ jds/*
 
 # User config and customization (never auto-updated)
 config/profile.yml
+config/models.yml
 portals.yml
 modes/_profile.md
+_backup/
 .update-dismissed
 .update-lock
 

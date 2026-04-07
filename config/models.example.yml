@@ -1,0 +1,17 @@
+# JobClaw 模型配置
+# 复制此文件到 config/models.yml 并填入你的 API Key
+# 至少配置一个模型即可使用
+
+# 默认使用的 provider（deepseek 或 kimi）
+default_provider: deepseek
+
+providers:
+  deepseek:
+    api_key: "sk-your-deepseek-key-here"
+    model: "deepseek-chat"   # 可选: deepseek-chat (V3), deepseek-reasoner (R1)
+    # 获取 API Key: https://platform.deepseek.com/
+
+  kimi:
+    api_key: "sk-your-moonshot-key-here"
+    model: "moonshot-v1-128k"   # 可选: moonshot-v1-128k, moonshot-v1-32k, moonshot-v1-8k
+    # 获取 API Key: https://platform.moonshot.cn/

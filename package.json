@@ -1,7 +1,8 @@
 {
-  "name": "career-ops",
+  "name": "jobclaw",
   "version": "1.0.0",
-  "description": "AI-powered job search pipeline built on Claude Code",
+  "type": "module",
+  "description": "AI-powered job search pipeline — career-ops fork with China localization (DeepSeek/Kimi)",
   "scripts": {
     "verify": "node verify-pipeline.mjs",
     "normalize": "node normalize-statuses.mjs",
@@ -11,10 +12,17 @@
     "sync-check": "node cv-sync-check.mjs",
     "update:check": "node update-system.mjs check",
     "update": "node update-system.mjs apply",
-    "rollback": "node update-system.mjs rollback"
+    "rollback": "node update-system.mjs rollback",
+    "dashboard": "node server.mjs",
+    "dev": "node server.mjs",
+    "cn:eval": "node jobclaw.mjs eval",
+    "cn:pdf": "node jobclaw.mjs pdf",
+    "cn:tracker": "node jobclaw.mjs tracker",
+    "cn:config": "node jobclaw.mjs config"
   },
-  "keywords": ["ai", "job-search", "claude-code", "career", "automation"],
+  "keywords": ["ai", "job-search", "claude-code", "deepseek", "kimi", "career", "求职", "简历"],
   "author": "Santiago Fernández de Valderrama <hi@santifer.io> (https://santifer.io)",
+  "contributors": ["JobClaw contributors"],
   "homepage": "https://santifer.io",
   "repository": {
     "type": "git",
@@ -22,6 +30,11 @@
   },
   "license": "MIT",
   "dependencies": {
-    "playwright": "^1.58.1"
+    "chalk": "^5.4.1",
+    "inquirer": "^12.6.0",
+    "js-yaml": "^4.1.0",
+    "marked": "^15.0.7",
+    "openai": "^4.86.2",
+    "playwright": "^1.59.0"
   }
 }
